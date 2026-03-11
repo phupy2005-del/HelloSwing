@@ -28,7 +28,7 @@ public class Main extends JFrame {
 		panelBottom.add(button);
 		
 		frame.add(paneltop, BorderLayout.NORTH);
-		frame.add(panelBottom, BorderLayout.SOUTH);
+		frame.add(panelBottom, BorderLayout.SOUTH)
 		
 		frame.setVisible(true);
 	}
